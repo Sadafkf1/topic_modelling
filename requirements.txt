@@ -1,0 +1,9 @@
+pandas>=1.5
+numpy>=1.23
+matplotlib>=3.6
+wordcloud>=1.9
+nltk>=3.8
+gensim>=4.3
+pyLDAvis>=3.4
+tqdm>=4.64
+psutil>=5.9
